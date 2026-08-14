@@ -1,0 +1,5 @@
+{
+    "luaState": "0x12345678",
+    "luaL_loadstring": "0x87654321",
+    "lua_pcall": "0x11223344"
+}
